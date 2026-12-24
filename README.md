@@ -17,12 +17,15 @@ Python, Jupyter lab, pandas, NumPy, Matplotlib, Seaborn, scikit-learn
 5. Trained Logistic Regression, KNN and Naive Bayes
 6. Applied feature engineering and retrained the models
 
-## Results
+ ## Results
 
-|        Model        | Accuracy | F1-score |
-| Logistic Regression |   87.5%  |   79.7%  |
-| Naive Bayes         |   86.5%  |   77.7%  |
-| KNN                 |   75.5%  |   55.9%  |
+| Model | Accuracy | F1-score |
+|---|---|---|
+| Logistic Regression | 87.5% | 79.7% |
+| Naive Bayes | 86.5% | 77.7% |
+| KNN | 75.5% | 55.9% |
+
+Logistic Regression performed best.
 
 Logistic Regression performed best.
 
